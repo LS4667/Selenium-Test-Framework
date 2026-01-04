@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="OpenMRS" parallel="classes" thread-count="5">
+    <test name="OpenMRSTest">
+        <classes>
+            <class name="com.orangeHRM.tests.LoginPageTest"/>
+            <class name="com.orangeHRM.tests.HomePageTest"/>
+        </classes>
+    </test>
+</suite>
